@@ -16,7 +16,7 @@ It provides tools for **DICOM manipulation**, **dose visualization**, **contouri
 ### **1. [Software Functionalities](Software-Functionalities)**
 A detailed overview of AMIGOpy’s main features, modules, and workflows.
 
-### **2. [Docstring Guidelines](Docstring-Guidelines)**
+### **2. [# Docstring & Type Hint Guidelines](Software-documentation-guidlines)**
 Our standard for writing clear, consistent, and automated documentation.
 
 ### **3. [Coding Standards](Coding-Standards)**
